@@ -1,0 +1,11 @@
+{
+  "name": "gamepadlab-core",
+  "description": "Measure analog stick drift, radial error and button cycles in JavaScript",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js","stickDiagnostics.js","circularity.js","README.fr.md"],
+  "license":"MIT",
+  "repository":"github:CapriSun9/GamepadLab",
+  "scripts":{"test":"node --test"}
+}
